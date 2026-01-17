@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Citas Académicas - Dr. Malacara",
+  "description": "Herramienta profesional para la gestión y generación de reportes de citas bibliográficas con numeración global automática y exportación a PDF estilo académico.",
+  "requestFramePermissions": []
+}
